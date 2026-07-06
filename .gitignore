@@ -1,0 +1,33 @@
+# dependencies
+web/node_modules/
+api/.venv/
+api/__pycache__/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# production
+web/.next/
+web/out/
+
+# env
+.env
+.env.local
+.env.production
+.env.development
+
+# os
+.DS_Store
+Thumbs.db
+
+# db
+data/*.db
+data/*.sqlite
+
+# logs
+*.log
+
+# ide
+.vscode/
+.idea/

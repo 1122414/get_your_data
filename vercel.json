@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "buildCommand": "cd web && npm install && npm run build",
+  "outputDirectory": "web/.next",
+  "framework": "nextjs",
+  "installCommand": "cd web && npm install",
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://get-your-data-api.vercel.app/api/:path*"
+    }
+  ]
+}
